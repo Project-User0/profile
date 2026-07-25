@@ -45,7 +45,7 @@ function About() {
                     A Passionate <br /> Software Developer
                 </h2>
                 <p className="md:w-2/3 text-left text-justify text-gray-800 mb-6 text-sm md:text-base leading-relaxed max-w-2xl md:mx-0">
-                    I’m Gaurav Karki, a Full-Stack Developer with skills in React.js, Node.js, PHP, and modern web technologies. I build scalable applications ranging from e-commerce platforms and auction systems to streaming sites and productivity tools. Skilled in frontend architecture, backend development, and database design, I deliver solutions that are intuitive, responsive, and production-ready.                </p>
+                    I’m Gaurav Karki, a Full-Stack Developer with skills in React.js, Node.js, Next.js and modern web technologies. I build scalable applications ranging from e-commerce platforms and auction systems to streaming sites and productivity tools. Skilled in frontend architecture, backend development and database design, I deliver solutions that are intuitive, responsive and production-ready.                </p>
             </div>
         </section>
     );

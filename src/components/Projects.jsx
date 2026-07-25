@@ -15,6 +15,10 @@ import img13 from "../attachments/horizon.png";
 import img14 from "../attachments/radison.png";
 import img15 from "../attachments/avm.png";
 import img16 from "../attachments/resort.png";
+import img17 from "../attachments/brandforless.png";
+import img18 from "../attachments/nepatech.png";
+import img19 from "../attachments/navyantech.png";
+import img20 from "../attachments/thesrkuniversity.png";
 
 function ProjectsAlternate() {
   const projects = [
@@ -24,14 +28,6 @@ function ProjectsAlternate() {
     //     description: "Taking your goods to last mile. Coming Soon...",
     //     image: "https://cdn.prod.website-files.com/6242d4e4cef98e13662b498e/67f99ce0de6f16c30326eb63_6494096a66becae9b854b670_MicrosoftTeams-image%2520(56).png",
     //     tech: ["React.js", "Node.js", "Express", "MySql", "Tailwind CSS"],
-    //     link: "#"
-    // },
-    // {
-    //     title: "E-commerce for Nature",
-    //     client: "GoGreen",
-    //     description: "Coming Soon...",
-    //     image: "https://rossiwrites.com/wp-content/uploads/2018/09/A-market-stall-selling-flowers-and-potted-plants-Vicenza-Italy-www.rossiwrites.com_.jpg",
-    //     tech: ["Next.js", "TypeScript", "MySql/Prisma", "Tailwind CSS"],
     //     link: "#"
     // },
     // {
@@ -58,9 +54,25 @@ function ProjectsAlternate() {
     //     tech: ["React.js", "Node.js", "Express", "MySql", "Tailwind CSS"],
     //     link: "#"
     // },
-        {
+    {
+      title: "Electronic E-commerce Website",
+      client: "NepaTech Electronics",
+      description: "Coming Soon...",
+      image: img18,
+      tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+      link: "https://thenepatech.vercel.app",
+    },
+    {
+      title: "Clothing E-commerce Website",
+      client: "Brand for Less",
+      description: "Coming Soon...",
+      image: img17,
+      tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+      link: "https://brandforless.vercel.app",
+    },
+    {
       title: "Resort Website",
-      client: "New Luxury Resort",
+      client: "Mayadevi Resort",
       description: "Coming Soon...",
       image: img16,
       tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -97,6 +109,31 @@ function ProjectsAlternate() {
       image: img15,
       tech: ["Next.js", "TypeScript", "Tailwind CSS"],
       link: "https://shreeavmss.vercel.app",
+    },
+        {
+      title: "University Management System",
+      client: "SRK University",
+      description:"The SRK University empowers learners with online courses, entrepreneurship programs, and affiliate packages like SRK Pro, Lite, Premium, and Basic.",
+      image: img20,
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "Firebase"],
+      link: "https://thesrkuniversity.com",
+    },
+    //     {
+    //   title: "File Sharing Platform",
+    //   client: "Doclock App",
+    //   description: "Coming Soon...",
+    //   image: img21,
+    //   tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+    //   link: "https://doclockapp.app",
+    // },
+        {
+      title: "Ecommerce Website",
+      client: "Navyan Tech - Navyantra",
+      description:
+          "NavyanTech is your trusted computer and laptop store in Nepal. We provide high-quality laptops, accessories, and expert repair services at affordable prices.",
+      image: img19,
+      tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+      link: "https://navyantech.com",
     },
     {
       title: "Online Job Portal",
