@@ -1,7 +1,7 @@
 import React from "react";
 import img1 from "../attachments/merosanjal.png";
 import img2 from "../attachments/auction.png";
-import img3 from "../attachments/nepshow.png";
+// import img3 from "../attachments/nepshow.png";
 import img4 from "../attachments/converter.png";
 import img5 from "../attachments/todoapp.png";
 import img6 from "../attachments/timely.png";
@@ -196,15 +196,15 @@ function ProjectsAlternate() {
       ],
       link: "https://github.com/gauravkarki0927/myauction",
     },
-    {
-      title: "Movies and Entertainment",
-      client: "NepShow",
-      description:
-        "Domestic Movies and series listed with high defination audio and video just like Netflix and Amazon Prime",
-      image: img3,
-      tech: ["React.js", "Node.js", "Tailwind CSS"],
-      link: "https://nepshow.netlify.app/",
-    },
+    // {
+    //   title: "Movies and Entertainment",
+    //   client: "NepShow",
+    //   description:
+    //     "Domestic Movies and series listed with high defination audio and video just like Netflix and Amazon Prime",
+    //   image: img3,
+    //   tech: ["React.js", "Node.js", "Tailwind CSS"],
+    //   link: "https://nepshow.netlify.app/",
+    // },
     {
       title: "Temperature Converter",
       client: "Frontend Practice",
