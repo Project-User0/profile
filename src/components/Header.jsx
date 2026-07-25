@@ -38,7 +38,7 @@ export default function Header() {
   return (
     <header className={`fixed top-0 left-0 w-full z-50 transition-all duration-100 ${scrolled || isOpen ? 'bg-white md:bg-[#ffffff98] backdrop-blur shadow' : 'bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-10 lg:px-42">
-        <div className="flex justify-center h-12 md:h-16 items-center">
+        <div className="flex md:justify-center h-12 md:h-16 md:items-center justify-end">
 
           <div className="flex gap-8">
             <nav className="hidden md:flex space-x-4 text-[14px]">
@@ -64,13 +64,13 @@ export default function Header() {
             </div>
           </div>
 
-          <div className="md:hidden flex items-center">
+          <div className="md:hidden flex items-center justify-end">
             <button
               ref={buttonRef}
               onClick={() => setIsOpen(!isOpen)}
               className="text-gray-700 hover:text-blue-600 focus:outline-none"
             >
-              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isOpen ? <X className="w-4 h-4 md:w-6 md:h-6" /> : <Menu className="w-4 h-4 md:w-6 md:h-6" />}
             </button>
           </div>
         </div>
@@ -78,7 +78,7 @@ export default function Header() {
 
       {isOpen && (
         <div ref={menuRef} className="md:hidden bg-white md:bg-[#ffffff98] backdrop-blur shadow transition-all duration-100">
-          <nav className="px-4 pt-2 pb-4 space-y-3">
+          <nav className="px-4 pt-2 pb-4 space-y-3 text-[12px]">
             <a href="#home" onClick={() => setIsOpen(false)} className="block text-gray-700 hover:text-blue-600">HOME</a>
             <a href="#about" onClick={() => setIsOpen(false)} className="block text-gray-700 hover:text-blue-600">ABOUT</a>
             <a href="#projects" onClick={() => setIsOpen(false)} className="block text-gray-700 hover:text-blue-600">PROJECTS</a>
